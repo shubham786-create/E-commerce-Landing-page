@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+body{
+    width:100%;
+    min-height:100vh;
+    
+}
+
+
+#root{
+    width: full;
+    height: full;
+}
